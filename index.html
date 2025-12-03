@@ -23,6 +23,7 @@
       <li>Galerie</li>
       <li class="px-4 bg-blue-500 rounded-lg">Contact</li>
     </ul>
+    <img class="w-10 " src="./public/icones/menu.svg" alt="" srcset="">
   </nav>
   <!-- fin de la navbar -->
 
@@ -121,7 +122,8 @@
     <div class="w-full flex flex-col h-auto px-5 py-5 gap-1">
       <div class="w-full mx-auto">
         <h3 class="text-3xl block pl-5 font-bold">Devenir un technicien qualifier avec nos formations</h3>
-        <p class="text-sm w-90  pt-5">Nos programmes s’articulent autour de cours immersifs qui vous permettent
+        <p class="text-sm w-85 text-justify  pt-5">Nos programmes s’articulent autour de cours immersifs qui vous
+          permettent
           d’apprendre en
           pratiquant, en
           expérimentant et en vous trompant, individuellement ou en groupe.
@@ -133,22 +135,30 @@
     </div>
     <!-- fin de la section projet formation -->
     <!-- debut de la section statistiques -->
-    <section>
-      <h4 class="text-center">STATISTIQUE DE L'ÉCOLE</h4>
-      <div class="w-full h-50 flex flex-wrap justify-evenly gap-2 bg-amber-800 items-center px-auto">
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center  gap-2 items-center text-xl"><span
-            class="text-2xl">+7</span>formations</div>
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center gap-2 items-center text-xl"><span>+200</span>étudiants
+    <section class="bg-[#d5d5d5] pt-5">
+      <h4 class="text-center font-bold">STATISTIQUE DE L'ÉCOLE</h4>
+      <div class="w-full h-auto py-3 flex flex-wrap justify-evenly gap-2 items-center px-auto">
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+7 </span>formations</p>
         </div>
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center gap-2 items-center text-xl"><span>+500</span>lauréats
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">2 </span><br>langues</p>
         </div>
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center gap-2 items-center text-xl"><span>+21</span>Personnel
-          enseignants
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+200 </span>étudiants</p>
         </div>
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center gap-2 items-center text-xl"><span>+41</span>Personnel
-          Administratif
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+500 </span>
+            lauréats</p>
         </div>
-        <div class="w-1/4 bg-green-500 h-20 flex justify-center gap-2 items-center "><span>2</span>langues</div>
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">30 </span>Personnel
+            Administratif</p>
+        </div>
+        <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+51 </span>Personnel enseignants
+          </p>
+        </div>
     </section>
     <!-- fin de la section statistiques -->
     <!-- debut de la section partenaire -->
@@ -162,11 +172,14 @@
         <div class="w-20 px-2">
           <a href="#"><img class="h-15 rounded-2xl" src="./public/TotalEnergies.png" alt="logo" srcset=""></a>
         </div>
+        <div class="w-20 px-2">
+          <a href="#"><img class="h-15 rounded-2xl" src="./public/Armoiries-de-la-Namibie.svg" alt="logo" srcset=""></a>
+        </div>
 
       </div>
       <!-- fin de la section partenaire -->
       <!-- debut de la section contact -->
-      <section class="w-full flex flex-wrap bg-[#002E6D]  gap-2 pb-2 ">
+      <section class="w-full flex flex-wrap bg-[#002E6D] py-5 pb-5  gap-2 mt-4 rounded-t-2xl">
         <h3 class="mx-auto text-2xl text-white font-bold">Contacts</h3>
         <div
           class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-4 mx-2 rounded-2xl gap-1 h-20 flec-col">
@@ -198,37 +211,25 @@
       </section>
       <!-- debut de la section contact -->
       <!-- debut de la section footer -->
-      <section class="w-full h-100 bg-amber-300">
-        <div class="w-full bg-blue-600 flex flex-col items-center justify-center rounded-xl py-2">
-          <p class="underline decoration-amber-600 decoration-5 text-lg font-black ">Formations</p>
+      <section class="w-full h-auto rounded-t-2xl pt-5 px-2 bg-amber-300">
+        <div
+          class="w-full text-center bg-blue-600 flex  flex-col gap-3 mb-5 items-center justify-evenly rounded-xl py-2">
+          <p class="underline decoration-amber-600 decoration-5 text-2xl font-black ">Formations</p>
           <ul>
-            <li><a href="#">Architecture</a></li>
-            <li><a href="#">Informatique
-              </a></li>
-            <li><a href="#">Génie civil</a></li>
-            <li><a href="#">Autres...</a></li>
+            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Bâtiment et Travaux
+                Publics (BTP)</a></p>
+            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Maintenance des
+                Équipements Industriels
+                (MEI)</a></p>
+            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Production des Cultures
+                Vivrières et
+                Industrielles (PCVI)</a></p>
+            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Autres...</a></p>
+
           </ul>
         </div>
-        <div class="w-full bg-blue-600 flex flex-col items-center justify-center rounded-xl py-2">
-          <p class="underline decoration-amber-600 decoration-5 text-lg font-black ">Formations</p>
-          <ul>
-            <li><a href="#">Architecture</a></li>
-            <li><a href="#">Informatique
-              </a></li>
-            <li><a href="#">Génie civil</a></li>
-            <li><a href="#">Autres...</a></li>
-          </ul>
-        </div>
-        <div class="w-full bg-blue-600 flex flex-col items-center justify-center rounded-xl py-2">
-          <p class="underline decoration-amber-600 decoration-5 text-lg font-black ">Formations</p>
-          <ul class="text-center">
-            <li><a href="#">Architecture</a></li>
-            <li><a href="#">Informatique
-              </a></li>
-            <li><a href="#">Génie civil</a></li>
-            <li><a href="#">Autres...</a></li>
-          </ul>
-        </div>
+
+
       </section>
       <!-- debut de la section footer -->
     </div>
