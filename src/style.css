@@ -4,6 +4,10 @@
 body{
     font-family: "Roboto", sans-serif;
 }
+nav{
+    background-color: #ffffffff;
+    box-shadow: 0 2px 8px 1px #110f0fde;
+}
 li {
     font-weight: 600;
     transition: 0.2s ease-in;
@@ -22,7 +26,11 @@ li:hover {
 }
 
 .heroFilter {
-    background-color: rgba(0, 0, 0, 0.582);
+    background-color: rgba(0, 0, 0, 0.62);
     color: white;
     text-shadow: 0 4px 2px 2px red;
+}
+
+@media(max-width: 640px){
+    
 }
