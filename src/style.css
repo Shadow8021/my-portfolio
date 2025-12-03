@@ -9,7 +9,7 @@ body {
 }
 
 nav {
-    background-color: #ffffffff;
+    background-color: #002E6D;
     box-shadow: 0 2px 8px 1px #110f0fde;
 }
 
@@ -25,9 +25,11 @@ li:hover {
 
 .hero {
     background-image: url("../public/iftpl.jpg");
-    object-fit: cover;
+    object-fit: contain;
+    background-size: 100%;
     background-attachment: center;
-
+    background-repeat: no-repeat;
+    background-position: center
 }
 
 .heroFilter {
@@ -39,6 +41,14 @@ li:hover {
 .icone-prog {
     width: 70px;
 
+}
+
+.programmes {
+    border-bottom: solid 2px black;
+}
+
+.contenaire {
+    background: linear-gradient(#002E6D, rgba(255, 0, 0, 0.555))
 }
 
 @media(max-width: 640px) {}
