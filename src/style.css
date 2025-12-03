@@ -51,4 +51,12 @@ li:hover {
     background: linear-gradient(#002E6D, rgba(255, 0, 0, 0.555))
 }
 
-@media(max-width: 640px) {}
+.borde {
+    border: solid 1 blue;
+}
+
+@media(max-width: 640px) {
+    nav {
+        display: none;
+    }
+}
