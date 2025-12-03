@@ -15,7 +15,7 @@
     <div class="py-auto w-15 ">
       <img src="./public/logo1.svg" alt="logo" />
     </div>
-    <ul class="flex justify-evenly gap-5">
+    <ul class="hidden justify-evenly gap-5 lg:flex">
       <li>Acceuil</li>
       <li>A propos</li>
       <li>Formations</li>
@@ -30,8 +30,8 @@
   <!-- debut de la section main -->
   <main>
     <!-- debut de la section heros -->
-    <section class="hero w-full h-auto max-w">
-      <div class="w-full h-100 heroFilter p-10 flex flex-col items-center justify-center">
+    <section class=" w-full h-auto max-w hero">
+      <div class="w-full h-100 heroFilter p-10 flex flex-col items-center justify-center lg:h-150">
         <h3 class="text-bold text-3xl mx-auto wrap max-w-200 text-center mt-5"><span
             class="text-[#D00D2D] font-bold">I.F.T.P.L</span>, le centre de reference où se forment les techniciens,
           ingénieurs
@@ -82,7 +82,7 @@
     </div>
     <!-- fin de la section programmes-->
     <!-- debut de la section comment commencer avec iftpl -->
-    <section class="w-full flex flex-col items-center justify-evenly py-10 px-5 h-auto contenaire ">
+    <section class="w-full flex flex-col items-center justify-evenly py-10 px-5 h-auto contenaire lg:flex-row gap-9">
       <div class="w-full">
         <img src="./public/iftpl.jpg" alt="toto" srcset="">
       </div>
@@ -100,28 +100,38 @@
     <div class="w-full flex flex-col gap-4 px-5 py-2">
       <div
         class="flex w-full text-[#D00D2D] justify-center gap-2 bg-[#002E6D] border border-blue-600 shadow-2xl rounded-2xl">
-        <div class="w-90 h-30 p-3 flex items-center rounded-full">
-          <img class="w-full" src="./public/icones/business-outline.svg" alt="logo">
+        <div class="w-90 h-30 p-3 flex items-center rounded-full lg:h-30 lg:w-40">
+          <img class="w-full" src="./public/icones/school_24dp_D00D2D_FILL0_wght400_GRAD0_opsz24.svg" alt="logo">
         </div>
         <div class=" w-200 h-30 flex items-center py-5 p-3 ">
-          <p class="text-[15px] font-bold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque ad optio
-            doloremque
-            rerum
-            assumenda quod
-          </p>
+          <p class="text-[12px] font-bold text-white lg:text-[15px]">Des formations pluridisciplinaires qui permettent à
+            l’étudiant de
+            lier
+            harmonieusement théorie et pratique, tout en cultivant son savoir-faire et son savoir-être.</p>
         </div>
       </div>
       <div
         class="flex flex-row-reverse w-full text-[#D00D2D] justify-center gap-2 bg-[#002E6D] border border-blue-600 shadow-2xl rounded-2xl">
-        <div class="w-90 h-30 p-3 flex items-center rounded-full">
-          <img class="w-full" src="./public/icones/business-outline.svg" alt="logo">
+        <div class="w-90 h-30 p-3 flex items-center rounded-full lg:h-30 lg:w-40">
+          <img class="w-full" src="./public/icones/apartment_24dp_D00D2D_FILL0_wght400_GRAD0_opsz24.svg" alt="logo">
         </div>
         <div class=" w-200 h-30 flex items-center py-5 p-3 ">
-          <p class="text-[15px] font-bold">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque ad optio
-            doloremque
-            rerum
-            assumenda quod
-          </p>
+          <p class="text-[12px] font-bold text-white lg:text-[15px]">Des résidences sécurisées et entièrement équipées,
+            ainsi qu’une
+            aumônerie
+            animée par la présence des prêtres jésuites, offrant un accompagnement personnalisé .</p>
+        </div>
+      </div>
+      <div
+        class="flex w-full text-[#D00D2D] justify-center gap-2 bg-[#002E6D] border border-blue-600 shadow-2xl rounded-2xl">
+        <div class="w-90 h-30 p-3 flex items-center rounded-full lg:h-30 lg:w-40">
+          <img class="w-full" src="./public/icones/lab_panel_24dp_D00D2D_FILL0_wght400_GRAD0_opsz24.svg" alt="logo">
+        </div>
+        <div class=" w-200 h-30 flex items-center py-5 p-3 ">
+          <p class="text-[12px] font-bold text-white lg:text-[15px]">Des laboratoires et ateliers dotés d’équipements de
+            pointe,
+            permettant de simuler avec précision les réalités industrielles et d’offrir une immersion technique complète
+            pour tous.</p>
         </div>
       </div>
 
@@ -129,8 +139,11 @@
     <!-- fin de la section information -->
     <!-- debut de la section projet formation -->
     <div class="w-full flex flex-col h-auto px-5 py-5 gap-1">
-      <div class="w-full mx-auto">
-        <h3 class="text-3xl block pl-5 font-bold">Devenir un technicien qualifier avec nos formations</h3>
+      <div class="w-full mx-auto lg:flex lg:justify-evenly lg:items-center lg:gap-3">
+        <h3 class="text-3xl block pl-5 font-bold text-[#D00D2D]  lg:text-wrap lg:max-w-100 lg:text-[2.5rem]">Devenir un
+          technicien
+          qualifier avec nos
+          formations</h3>
         <p class="text-sm w-85 text-justify  pt-5">Nos programmes s’articulent autour de cours immersifs qui vous
           permettent
           d’apprendre en
@@ -140,12 +153,12 @@
           acteurs centraux de votre formation. Elle favorise l’acquisition de soft skills et de savoir-faire essentiels,
           véritables fondations d’un parcours professionnel solide, durable et valorisant.</p>
       </div>
-      <!-- <div class="w-1/2 bg-amber-600"></div> -->
+
     </div>
     <!-- fin de la section projet formation -->
     <!-- debut de la section statistiques -->
     <section class="bg-[#d5d5d5] pt-5">
-      <h4 class="text-center font-bold">STATISTIQUE DE L'ÉCOLE</h4>
+      <h4 class="text-center font-bold text-2xl">STATISTIQUE DE L'ÉCOLE</h4>
       <div class="w-full h-auto py-3 flex flex-wrap justify-evenly gap-2 items-center px-auto">
         <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
           <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+7 </span>formations</p>
@@ -188,35 +201,39 @@
       </div>
       <!-- fin de la section partenaire -->
       <!-- debut de la section contact -->
-      <section class="w-full flex flex-wrap bg-[#002E6D] py-5 pb-5  gap-2 mt-4 rounded-t-2xl">
+      <section class="w-full flex flex-col bg-[#002E6D] py-5 pb-5  gap-2 mt-4 rounded-t-2xl">
         <h3 class="mx-auto text-2xl text-white font-bold">Contacts</h3>
-        <div
-          class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-4 mx-2 rounded-2xl gap-1 h-20 flec-col">
-          <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
-          <div>
-            <p class="font-bold">E-mail</p>
-            <p class="font-light text-[15px]">gregoyaga@gmail.com</p>
-            <p class="font-light text-[15px]">envoyez-nous un couriel à tout moment</p>
+        <div class="flex flex-col w-full px-10 gap-5 justify-center lg:flex-row">
+          <div
+            class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-7 mx-2 rounded-2xl gap-1 h-20 flec-col lg:w-1/4">
+            <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
+            <div class="w-80">
+              <p class="font-bold text-lg">E-mail</p>
+              <p class="font-light text-[14px]">gregoyaga@gmail.com</p>
+              <p class="font-light text-[11px]">envoyez-nous un couriel à tout moment</p>
+            </div>
+          </div>
+          <div
+            class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-7 mx-2 rounded-2xl gap-1 h-20 flec-col lg:w-1/4">
+            <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
+            <div class="w-80">
+              <p class="font-bold text-lg">E-mail</p>
+              <p class="font-light text-[14px]">gregoyaga@gmail.com</p>
+              <p class="font-light text-[11px]">envoyez-nous un couriel à tout moment</p>
+            </div>
+          </div>
+          <div
+            class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-7 mx-2 rounded-2xl gap-1 h-20 flec-col lg:w-1/4">
+            <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
+            <div class="w-80">
+              <p class="font-bold text-lg">E-mail</p>
+              <p class="font-light text-[14px]">gregoyaga@gmail.com</p>
+              <p class="font-light text-[11px]">envoyez-nous un couriel à tout moment</p>
+            </div>
           </div>
         </div>
-        <div
-          class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-4 mx-2 rounded-2xl gap-1 h-20 flec-col">
-          <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
-          <div>
-            <p class="font-bold">E-mail</p>
-            <p class="font-light text-[15px]">gregoyaga@gmail.com</p>
-            <p class="font-light text-[15px]">envoyez-nous un couriel à tout moment</p>
-          </div>
-        </div>
-        <div
-          class="flex items-center w-full px-7 border border-blue-600 shadow-2xl py-4 mx-2 rounded-2xl gap-1 h-20 flec-col">
-          <img class="w-10" src="./public/icones/mail-outline.svg" alt="lola">
-          <div>
-            <p class="font-bold">E-mail</p>
-            <p class="font-light text-[15px]">gregoyaga@gmail.com</p>
-            <p class="font-light text-[15px]">envoyez-nous un couriel à tout moment</p>
-          </div>
-        </div>
+
+
       </section>
       <!-- debut de la section contact -->
       <!-- debut de la section footer -->
