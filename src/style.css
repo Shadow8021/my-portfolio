@@ -1,13 +1,15 @@
 @import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-body{
+body {
     font-family: "Roboto", sans-serif;
 }
-nav{
+
+nav {
     background-color: #ffffffff;
     box-shadow: 0 2px 8px 1px #110f0fde;
 }
+
 li {
     font-weight: 600;
     transition: 0.2s ease-in;
@@ -31,6 +33,9 @@ li:hover {
     text-shadow: 0 4px 2px 2px red;
 }
 
-@media(max-width: 640px){
-    
+.icone-prog {
+    width: 70px;
+
 }
+
+@media(max-width: 640px) {}
