@@ -11,6 +11,7 @@ body {
 nav {
     background-color: #002E6D;
     box-shadow: 0 2px 8px 1px #110f0fde;
+    width: 100%;
 }
 
 li {
@@ -20,7 +21,7 @@ li {
 }
 
 li:hover {
-    color: red;
+    color: #D00D2D;
 }
 
 .hero {
@@ -56,7 +57,7 @@ li:hover {
 }
 
 @media(max-width: 640px) {
-    nav {
+    nav ul {
         display: none;
     }
 }
