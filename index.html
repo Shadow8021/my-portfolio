@@ -11,7 +11,7 @@
 
 <body>
   <!-- debut de la nav bar  -->
-  <nav class="w-full shadow-sm h-17 mx-auto flex items-center px-10 justify-between sticky top-0 left-0 z-10">
+  <nav class="w-full shadow-sm h-17  flex items-center px-10 justify-between sticky top-0 left-0 z-10">
     <div class="py-auto w-15 ">
       <img src="./public/logo1.svg" alt="logo" />
     </div>
@@ -43,7 +43,7 @@
     <!-- fin de la section heros -->
     <!-- debut de la section programmes-->
     <div class=" w-full flex flex-col pt-3 h-auto max-w programmes">
-      <h3 class="text-center text-2xl font-bold">NOS PROGRAMMES</h3>
+      <h3 class="text-center text-2xl font-bold text-[#D00D2D] ">NOS PROGRAMMES</h3>
       <div class="flex flex-col items-center justify-evenly mt-5 w-full gap-9 min-w-100 h-auto p-5 lg:flex-row ">
         <a class="block" href="#">
           <div
@@ -145,7 +145,7 @@
           technicien
           qualifier avec nos
           formations</h3>
-        <p class="text-sm w-85 text-justify  pt-5">Nos programmes s’articulent autour de cours immersifs qui vous
+        <p class="text-sm w-full text-justify pt-5">Nos programmes s’articulent autour de cours immersifs qui vous
           permettent
           d’apprendre en
           pratiquant, en
@@ -159,13 +159,13 @@
     <!-- fin de la section projet formation -->
     <!-- debut de la section statistiques -->
     <section class="bg-[#d5d5d5] pt-5">
-      <h4 class="text-center font-bold text-2xl">STATISTIQUE DE L'ÉCOLE</h4>
+      <h4 class="text-center font-bold text-2xl text-[#D00D2D] ">STATISTIQUE DE L'ÉCOLE</h4>
       <div class="w-full h-auto py-3 flex flex-wrap justify-evenly gap-2 items-center px-auto">
         <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
           <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+7 </span>formations</p>
         </div>
         <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
-          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">2 </span><br>langues</p>
+          <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">2 </span>langages</p>
         </div>
         <div class="w-1/3  h-20 flex justify-center px-6 gap-2 items-center text-xl">
           <p class="text-lg text-center"><span class="text-[#D00D2D] text-xl font-bold">+200 </span>étudiants</p>
@@ -186,7 +186,7 @@
     <!-- fin de la section statistiques -->
     <!-- debut de la section partenaire -->
     <div class="py-3 pb-3">
-      <h3 class="text-center font-extrabold text-2xl">NOS PARTENAIRES</h3>
+      <h3 class="text-center font-extrabold my-5 text-2xl">NOS PARTENAIRES</h3>
       <div class="w-full flex gap-2 justify-evenly flex-wrap ">
         <div class="w-20 px-2">
           <a href="#"><img class="rounded-2xl" src="./public/Metp.png" alt="logo" srcset=""></a>
@@ -239,25 +239,57 @@
       </section>
       <!-- debut de la section contact -->
       <!-- debut de la section footer -->
-      <section class="w-full h-auto rounded-t-2xl pt-5 px-2 bg-amber-300">
-        <div
-          class="w-full text-center bg-blue-600 flex  flex-col gap-3 mb-5 items-center justify-evenly rounded-xl py-2">
-          <p class="underline decoration-amber-600 decoration-5 text-2xl font-black ">Formations</p>
-          <ul>
-            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Bâtiment et Travaux
-                Publics (BTP)</a></p>
-            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Maintenance des
-                Équipements Industriels
-                (MEI)</a></p>
-            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Production des Cultures
-                Vivrières et
-                Industrielles (PCVI)</a></p>
-            <p class="underline decoration-white decoration-1 underline-offset-5"><a href="#">Autres...</a></p>
+      <section class="w-full flex border border-t-red-600 flex-col h-auto pt-5 px-5 bg-[#002E6D] lg:px-5">
+        <div class="flex flex-col ">
+          <div
+            class="w-full text-center flex  flex-col gap-3 mb-5 items-center justify-evenly rounded-xl py-2 lg:flex-row">
+            <div
+              class="lg:text-left px-4 rounded-2xl border border-blue-600 font-bold text-sm py-1 lg:min-w-80 lg:text-wrap">
+              <p class=" text-2xl font-bold text-white mb-2 ">Formations</p>
+              <ul>
+                <p class=" py-1  text-[#D00D2D]"><a href="#">Bâtiment et Travaux
+                    Publics (BTP)</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">Maintenance des
+                    Équipements Industriels
+                    (MEI)</a></p>
+                <p class=" py-1 text-[#D00D2D]"><a href="#">Production des
+                    Cultures
+                    Vivrières et
+                    Industrielles (PCVI)</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">Autres...</a></p>
 
-          </ul>
-        </div>
+              </ul>
+            </div>
+            <div class="lg:text-left px-4 rounded-2xl border border-blue-600 font-bold text-sm py-1 lg:min-w-85">
+              <p class=" text-2xl font-bold text-white mb-2 ">Autres informations</p>
+              <ul>
+                <p class=" py-1  text-[#D00D2D]"><a href="#">Condition d'inscription</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">resultat du concours passé</p>
+                <p class=" py-1 text-[#D00D2D]"><a href="#">rsultat du BAC 2025</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">Autres...</a></p>
+
+              </ul>
+            </div>
+            <div class="lg:min-w-90 px-4 rounded-2xl border border-blue-600 font-bold text-sm py-1 lg:text-right">
+              <p class=" text-2xl font-bold text-white mb-2 ">Liens rapides</p>
+              <ul>
+                <p class=" py-1  text-[#D00D2D]"><a href="#">Galerie
+                    Publics (BTP)</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">A propos</a></p>
+                <p class=" py-1 text-[#D00D2D]"><a href="#">Contacter nous</a></p>
+                <p class="py-1 text-[#D00D2D]"><a href="#">Autres...</a></p>
+
+              </ul>
+            </div>
 
 
+
+          </div>
+          <section class="flex items-center rounded-t-2xl justify-center bg-[#02214d] h-20">
+            <ul>
+              <li><a class="font-extralight" href="#">© 2025 IFTPL LOUDIMA | Tous les droits sont réservés.</a></li>
+            </ul>
+          </section>
       </section>
       <!-- debut de la section footer -->
     </div>
