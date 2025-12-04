@@ -140,7 +140,7 @@
     <!-- fin de la section information -->
     <!-- debut de la section projet formation -->
     <div class="w-full flex flex-col h-auto px-5 py-5 gap-1">
-      <div class="w-full mx-auto lg:flex lg:justify-evenly lg:items-center lg:gap-3">
+      <div class="w-full mx-auto py-5 lg:flex lg:justify-evenly lg:items-center lg:gap-3">
         <h3 class="text-3xl block pl-5 font-bold text-[#D00D2D]  lg:text-wrap lg:max-w-100 lg:text-[2.5rem]">Devenir un
           technicien
           qualifier avec nos
@@ -184,6 +184,45 @@
         </div>
     </section>
     <!-- fin de la section statistiques -->
+    <!-- debut du slider -->
+    <div class="max-w-xl mx-auto py-10">
+      <h2 class="text-2xl font-bold text-center mb-6">Témoignages</h2>
+
+      <div class="relative overflow-hidden" id="slider">
+        <!-- Slides -->
+        <div class="flex transition-transform duration-500" id="slides">
+
+          <div class="min-w-full px-6 text-center">
+            <p class="text-lg italic">"Service impeccable, je recommande vivement !"</p>
+            <h3 class="mt-4 font-semibold">— Marie Dupont</h3>
+          </div>
+
+          <div class="min-w-full px-6 text-center">
+            <p class="text-lg italic">"Une équipe à l'écoute et un résultat parfait."</p>
+            <h3 class="mt-4 font-semibold">— Lucas Martin</h3>
+          </div>
+
+          <div class="min-w-full px-6 text-center">
+            <p class="text-lg italic">"Expérience incroyable du début à la fin."</p>
+            <h3 class="mt-4 font-semibold">— Sophie Bernard</h3>
+          </div>
+
+        </div>
+
+        <!-- Boutons -->
+        <button id="prev" class="absolute top-1/2 left-2 -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full">
+          ‹
+        </button>
+
+        <button id="next" class="absolute top-1/2 right-2 -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full">
+          ›
+        </button>
+      </div>
+
+      <!-- Pagination -->
+      <div id="pagination" class="flex justify-center mt-4 space-x-2"></div>
+    </div>
+    <!-- fin du slider -->
     <!-- debut de la section partenaire -->
     <div class="py-3 pb-3">
       <h3 class="text-center font-extrabold my-5 text-2xl">NOS PARTENAIRES</h3>
